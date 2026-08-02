@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ランダム振り分け</title>
+<script>
+  // ランダムに振り分けたいURLをここに書く
+  const urls = [
+    "https://docs.google.com/forms/d/1nV9E-St4pxnMtrmwJmMrMWqAJQORuFodcy5R0b9i62s/viewform",
+    "https://docs.google.com/forms/d/1tZ412nVCuGsGzK6DtelsFG2XZY8nyMG0jKhNo7nDVVY/viewform"
+  ];
+
+  window.onload = function () {
+    const i = Math.floor(Math.random() * urls.length);
+    location.href = urls[i];
+  };
+</script>
+</head>
+<body>
+移動中です…
+</body>
+</html>
